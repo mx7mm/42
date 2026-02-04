@@ -1,0 +1,23 @@
+Ex09 – ft_strcapitalize
+
+Goal (in simple words):
+Capitalize the first letter of each word, make the rest lowercase.
+
+What you are expected to do:
+- A word starts after a non-alphanumeric character.
+- First letter of each word should be uppercase.
+- Other letters in the word should be lowercase.
+
+How to write it (step-by-step):
+1) First, make the whole string lowercase.
+2) Walk through the string.
+3) If a character is a letter and the previous character is not alphanumeric,
+   make it uppercase.
+
+Why it works:
+- Lowercasing first avoids mixed cases.
+- Checking word boundaries ensures only word starts are capitalized.
+
+Beginner tips:
+- Alphanumeric means A–Z, a–z, 0–9.
+- The first character is a word start if it is alphanumeric.

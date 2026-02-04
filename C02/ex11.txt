@@ -1,0 +1,23 @@
+Ex11 – ft_putstr_non_printable
+
+Goal (in simple words):
+Print a string, but replace non-printable characters with \xx (hex).
+
+What you are expected to do:
+- For printable characters (ASCII 32–126), print them as-is.
+- For others, print a backslash followed by two lowercase hex digits.
+
+How to write it (step-by-step):
+1) Loop through each character.
+2) If printable, write it.
+3) If not printable:
+   - write '\\'
+   - compute hex digits (value / 16 and value % 16)
+   - write the two hex chars.
+
+Why it works:
+- Hex representation makes non-printable characters visible.
+
+Beginner tips:
+- Use a string "0123456789abcdef" to map hex digits.
+- Cast to unsigned char to avoid negative values.

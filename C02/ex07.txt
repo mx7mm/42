@@ -1,0 +1,17 @@
+Ex07 – ft_strupcase
+
+Goal (in simple words):
+Convert a string to uppercase.
+
+What you are expected to do:
+- Change lowercase letters to uppercase.
+- Leave other characters unchanged.
+- Return the same string pointer.
+
+How to write it (step-by-step):
+1) Loop through the string.
+2) If char is between 'a' and 'z', subtract 32 to make it uppercase.
+3) Continue until '\0'.
+
+Why it works:
+- In ASCII, 'A' is 32 less than 'a'.

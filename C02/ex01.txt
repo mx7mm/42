@@ -1,0 +1,20 @@
+Ex01 – ft_strncpy
+
+Goal (in simple words):
+Copy at most n characters from src to dest.
+
+What you are expected to do:
+- Copy up to n characters.
+- If src is shorter than n, fill the rest with '\0'.
+- Return dest.
+
+How to write it (step-by-step):
+1) Copy while i < n and src[i] != '\0'.
+2) If i < n, fill dest[i] with '\0' until i == n.
+3) Return dest.
+
+Why it works:
+- Ensures exactly n bytes are written to dest.
+
+Beginner tips:
+- dest must be large enough for n characters.

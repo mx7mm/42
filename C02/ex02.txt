@@ -1,0 +1,20 @@
+Ex02 – ft_str_is_alpha
+
+Goal (in simple words):
+Check if a string contains only letters.
+
+What you are expected to do:
+- Return 1 if every character is a letter (A–Z or a–z).
+- Return 0 otherwise.
+- An empty string counts as true (return 1).
+
+How to write it (step-by-step):
+1) Loop through each character until '\0'.
+2) If a character is not in 'A'–'Z' and not in 'a'–'z', return 0.
+3) If you reach '\0' without problems, return 1.
+
+Why it works:
+- The checks guarantee only alphabetic characters.
+
+Beginner tips:
+- Use simple ASCII range checks.

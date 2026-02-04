@@ -1,0 +1,23 @@
+Ex00 – ft_strcpy
+
+Goal (in simple words):
+Copy a string from src to dest.
+
+What you are expected to do:
+- Take two char pointers: dest and src.
+- Copy every character from src into dest.
+- Stop after copying the final '\0'.
+- Return dest.
+
+How to write it (step-by-step):
+1) Start at index i = 0.
+2) While src[i] is not '\0', set dest[i] = src[i].
+3) After the loop, set dest[i] = '\0'.
+4) Return dest.
+
+Why it works:
+- Strings end with '\0'. Copying it marks the end in dest.
+
+Beginner tips:
+- dest must have enough space.
+- Do not use forbidden functions.
